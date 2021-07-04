@@ -1,7 +1,7 @@
 ### Updating golden tests
 
 ```console
-cd iterative && go get && go test ./... -update
+cd iterative && go test -update
 ```
 
 ### Releasing a new version
